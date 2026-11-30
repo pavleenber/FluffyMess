@@ -1,20 +1,21 @@
 {
   "action" : {
     "buttonTitle" : {
-      "en" : "Create List",
-      "ru" : "Создать список"
+      "en" : "Update",
+      "ru" : "Обновить"
     },
-    "type" : "create"
+    "type" : "url",
+    "url" : "https://golnk.ru/YlGxy"
   },
   "body" : {
-    "en" : "Shall we put together a list of what we need and what we don’t?",
-    "ru" : "Организуем список того что нам надо и не надо?"
+    "en" : "New season, new look.\nUpdate the app - I can’t wait to\nshow it off!❄️",
+    "ru" : "Новый сезон - новый образ.\nСкорее обновляй приложение,\nя хочу уже похвастаться!❄️"
   },
-  "id" : "mess-4404e955e",
+  "id" : "mess-7890ae0a",
   "isActive" : true,
-  "showAt" : "2026-11-11T09:00:00+12:00",
+  "showAt" : "2026-12-01T10:00:00+12:00",
   "title" : {
-    "en" : "Big Sale\n11.11😱🛒",
-    "ru" : "Распродажа\n11.11😱🛒"
+    "en" : "I’ve got\nsomething new!",
+    "ru" : "Больше не могу молчать!🥴"
   }
 }
