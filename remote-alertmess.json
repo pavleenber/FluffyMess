@@ -1,71 +1,141 @@
 [
   {
+    "background": "sadBG",
+    "body": {
+      "en": "Then I took a little break… and somehow the plans got even\nbigger 😮‍💨",
+      "ru": "Собирался столько всего сделать! Потом немного полежал… И планы стали ещё больше 😮‍💨"
+    },
+    "id": "mess-dbf328fb",
+    "isActive": true,
+    "showAt": "2026-12-04T10:00:00+12:00",
+    "title": {
+      "en": "I had so many\nplans for today!",
+      "ru": "Вообще,\nя сегодня…"
+    }
+  },
+  {
+    "background": "RE_ShockBG",
+    "body": {
+      "en": "I just need to stop getting distracted. Oh, look, something shiny! ✨",
+      "ru": "Нужно просто перестать отвлекаться. Ой, смотри,\nчто-то блестит! ✨"
+    },
+    "id": "mess-310158cd",
+    "isActive": true,
+    "showAt": "2026-12-09T10:00:00+12:00",
+    "title": {
+      "en": "How to get everything done?",
+      "ru": "Я придумал,\nкак всё успевать!"
+    }
+  },
+  {
+    "background": "RemoteEvent_BG",
+    "body": {
+      "en": "You get things done, and I provide the cozy atmosphere 🤭",
+      "ru": "Ты всё делаешь, а я создаю\nуютную атмосферу 🤭"
+    },
+    "id": "mess-983a7f17",
+    "isActive": true,
+    "showAt": "2026-12-12T10:00:00+12:00",
+    "title": {
+      "en": "You know why\nwe make a great team? 🤌",
+      "ru": "Знаешь, почему мы отличная команда?"
+    }
+  },
+  {
+    "background": "AchiClownBG",
+    "body": {
+      "en": "Physically? Not quite.\nBut let’s not get into details",
+      "ru": "Физически - пока нет, но это уже ненужные детали"
+    },
+    "id": "mess-e5e181fd",
+    "isActive": true,
+    "showAt": "2026-12-14T10:00:00+12:00",
+    "title": {
+      "en": "I’m mentally\nready for a new week! 🫡",
+      "ru": "Я морально\nготов к новой неделе! 🫡"
+    }
+  },
+  {
+    "background": "RE_WowBG",
+    "body": {
+      "en": "Good! I was starting to talk to the reminders. They’re not very chatty🤭",
+      "ru": "А то я уже начал разговаривать\nс напоминаниями. А они отвечают довольно сухо🤭"
+    },
+    "id": "mess-f39c2a5a",
+    "isActive": true,
+    "showAt": "2026-12-17T10:00:00+12:00",
+    "title": {
+      "en": "Yes! Are you\nthere!👀",
+      "ru": "Ура! Ты здесь!"
+    }
+  },
+  {
+    "background": "AchiSnowman_coolBG",
+    "body": {
+      "en": "Just need to deal with a few things from this one…",
+      "ru": "Нам осталось с тобой только разобраться с делами из этого…"
+    },
+    "id": "mess-48d432e0",
+    "isActive": true,
+    "showAt": "2026-12-20T10:00:00+12:00",
+    "title": {
+      "en": "I’m already\nmentally in the\nnew year! 🎉",
+      "ru": "Я уже морально\nв следующем году!"
+    }
+  },
+  {
+    "body": {
+      "en": "I’d ask it to slow down, but I can barely keep up 😤",
+      "ru": "Я бы попросил его немного подождать, но сам уже не успеваю за ним 😤"
+    },
+    "id": "mess-693dbe92",
+    "isActive": true,
+    "showAt": "2026-12-26T10:00:00+12:00",
+    "title": {
+      "en": "December seems\nto be in a hurry…",
+      "ru": "Декабрь\nторопится…"
+    }
+  },
+  {
     "background": "coolBG",
     "body": {
-      "en": "Until it’s out, let’s complete today’s side quests: eat, relax, and remember everything🤭",
-      "ru": "Но, для начала предлагаю\nпройти побочные задания:\nпоесть, отдохнуть и ничего\nне забыть🤭"
+      "en": "Is it still December, or can I start making wishes for the new year? 🎄",
+      "ru": "Это ещё декабрь или уже можно загадывать желания?🎄"
     },
-    "id": "mess-e2d58263",
+    "id": "mess-39645608",
     "isActive": true,
-    "showAt": "2026-11-18T09:00:00+12:00",
+    "showAt": "2026-12-28T10:00:00+12:00",
     "title": {
-      "en": "Are you ready\nfor GTA 6? 🎮",
-      "ru": "Готовы\nк GTA 6? 🎮"
+      "en": "I’ve completely\nlost track of time…",
+      "ru": "Какой сегодня день?"
     }
   },
   {
     "background": "AchiClownBG",
     "body": {
-      "en": "You can start the week with\none tiny task. Let’s leave\nthe big ones alone for now.",
-      "ru": "Сегодня можно начать неделю\nс маленького дела. Большие\nпока не трогаем."
+      "en": "serious and responsible. Actually… why ruin my reputation? 😌",
+      "ru": "я стану серьёзнее и ответственнее. Хотя… зачем портить себе репутацию? 😌"
     },
-    "id": "mess-e76e530a",
+    "id": "mess-0ec4115f",
     "isActive": true,
-    "showAt": "2026-11-23T09:00:00+12:00",
+    "showAt": "2026-12-31T10:00:00+12:00",
     "title": {
-      "en": "Important announcement! 📢",
-      "ru": "Важная\nновость! 🚨"
+      "en": "Next year, I’ll be more…",
+      "ru": "В следующем\nгоду…"
     }
   },
   {
-    "background": "AchiClownBG",
+    "background": "RE_WowBG",
     "body": {
-      "en": "Complete one task and get… my admiration. No limits!",
-      "ru": "Выполни одно дело и получи… моё восхищение. Без ограничений!"
+      "en": "Ready for a fresh start? Let’s try not to fill it with chores just yet.",
+      "ru": "Ну что, начнём всё с чистого листа? Только давай пока не будем его пачкать делами."
     },
-    "id": "mess-426ac40i",
+    "id": "mess-771b9fa5",
     "isActive": true,
-    "showAt": "2026-11-27T09:00:00+12:00",
+    "showAt": "2027-01-01T09:00:00+12:00",
     "title": {
-      "en": "Today only! A special offer! 🎁",
-      "ru": "🎁Дарю оффер\nна Black Friday!"
+      "en": "Happy\nNew Year! 🎁🎄🎉",
+      "ru": "С Новым\nгодом! 🎁🎄🎉"
     }
-  },
-{
-  "body" : {
-    "en" : "I sure can. Especially when it’s time to crawl out from under the blanket 🥶",
-    "ru" : "Я вот чувствую. Особенно когда нужно вылезать из-под одеяла 🥶"
-  },
-  "id" : "mess-cffeeff0",
-  "isActive" : true,
-  "showAt" : "2026-11-28T09:00:00+12:00",
-  "title" : {
-    "en" : "Can you feel \nwinter coming?",
-    "ru" : "Чувствуешь приближение зимы? ☃"
   }
-},
-  {
-  "background" : "RemoteEvent_BG",
-  "body" : {
-    "en" : "Are you ready for winter? Something exciting is coming…",
-    "ru" : "А ты уже готовишься\nутепляться?🧣❄️"
-  },
-  "id" : "mess-d26fa2a9",
-  "isActive" : true,
-  "showAt" : "2026-11-30T09:00:00+12:00",
-  "title" : {
-    "en" : "Winter outfit\nready!🧣",
-    "ru" : "Уже ищю свой зимний костюм!"
-  }
-}  
 ]
