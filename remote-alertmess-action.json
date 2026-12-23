@@ -1,21 +1,22 @@
 {
   "action" : {
     "buttonTitle" : {
-      "en" : "Update",
-      "ru" : "Обновить"
+      "en" : "Update App",
+      "ru" : "Обновить в App Store"
     },
     "type" : "url",
     "url" : "https://golnk.ru/YlGxy"
   },
+  "background" : "RE_ShockBG",
   "body" : {
-    "en" : "New season, new look.\nUpdate the app - I can’t wait to\nshow it off!❄️",
-    "ru" : "Новый сезон - новый образ.\nСкорее обновляй приложение,\nя хочу уже похвастаться!❄️"
+    "en" : "An update has been released that fixes old bugs and adds new ones!",
+    "ru" : "Вышло обновление которое исправляет старые ошибки и добавляет новые!"
   },
-  "id" : "mess-7890ae0a",
+  "id" : "mess-d9d6e57d",
   "isActive" : true,
-  "showAt" : "2026-12-01T10:00:00+12:00",
+  "showAt" : "2026-12-24T15:00:00+12:00",
   "title" : {
-    "en" : "I’ve got\nsomething new!",
-    "ru" : "Больше не могу молчать!🥴"
+    "en" : "It can’t be!",
+    "ru" : "Не может быть!"
   }
 }
