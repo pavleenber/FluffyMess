@@ -1,22 +1,19 @@
-{
+
   "action" : {
     "buttonTitle" : {
-      "en" : "Update App",
-      "ru" : "Обновить в App Store"
+      "ru" : "Бегу смотреть!"
     },
     "type" : "url",
-    "url" : "https://golnk.ru/YlGxy"
+    "url" : "https://fluffyapp.ru/newyear27"
   },
-  "background" : "RE_ShockBG",
+  "background" : "RemoteEvent_BG",
   "body" : {
-    "en" : "An update has been released that fixes old bugs and adds new ones!",
-    "ru" : "Вышло обновление которое исправляет старые ошибки и добавляет новые!"
+    "ru" : "Наши итоги уходящего года \nи готовность разместить тебя на нашей доске славы!"
   },
-  "id" : "mess-d9d6e57d",
+  "id" : "mess-1f1eea15",
   "isActive" : true,
-  "showAt" : "2026-12-24T15:00:00+12:00",
+  "showAt" : "2026-12-28T09:00:00+12:00",
   "title" : {
-    "en" : "It can’t be!",
-    "ru" : "Не может быть!"
+    "ru" : "Итоги года и\nдоска славы! ⭐️"
   }
 }
