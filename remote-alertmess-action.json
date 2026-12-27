@@ -16,4 +16,23 @@
   "title" : {
     "ru" : "Итоги года и\nдоска славы! ⭐️"
   }
-}
+},
+{
+  "action" : {
+    "buttonTitle" : {
+      "ru" : "Узнать подробнее 👀"
+    },
+    "type" : "url",
+    "url" : "https://fluffyapp.ru/newyear27"
+  },
+  "background" : "RE_WowBG",
+  "body" : {
+    "ru" : "Тебя очень не хватает на нашей доске славы!"
+  },
+  "id" : "mess-4a345d16",
+  "isActive" : true,
+  "showAt" : "2026-12-29T09:25:00+12:00",
+  "title" : {
+    "ru" : "Наши итоги -\nэто ты! 🫵🎄"
+  }
+]
