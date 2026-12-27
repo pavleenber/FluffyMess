@@ -1,38 +1,40 @@
-
-  "action" : {
-    "buttonTitle" : {
-      "ru" : "Бегу смотреть!"
+[
+  {
+    "action": {
+      "buttonTitle": {
+        "ru": "Бегу смотреть!"
+      },
+      "type": "url",
+      "url": "https://fluffyapp.ru/newyear27"
     },
-    "type" : "url",
-    "url" : "https://fluffyapp.ru/newyear27"
-  },
-  "background" : "RemoteEvent_BG",
-  "body" : {
-    "ru" : "Наши итоги уходящего года \nи готовность разместить тебя на нашей доске славы!"
-  },
-  "id" : "mess-1f1eea15",
-  "isActive" : true,
-  "showAt" : "2026-12-28T09:00:00+12:00",
-  "title" : {
-    "ru" : "Итоги года и\nдоска славы! ⭐️"
-  }
-},
-{
-  "action" : {
-    "buttonTitle" : {
-      "ru" : "Узнать подробнее 👀"
+    "background": "RemoteEvent_BG",
+    "body": {
+      "ru": "Наши итоги уходящего года \nи готовность разместить тебя на нашей доске славы!"
     },
-    "type" : "url",
-    "url" : "https://fluffyapp.ru/newyear27"
+    "id": "mess-1f1eea15",
+    "isActive": true,
+    "showAt": "2026-12-28T09:00:00+12:00",
+    "title": {
+      "ru": "Итоги года и\nдоска славы! ⭐️"
+    }
   },
-  "background" : "RE_WowBG",
-  "body" : {
-    "ru" : "Тебя очень не хватает на нашей доске славы!"
-  },
-  "id" : "mess-4a345d16",
-  "isActive" : true,
-  "showAt" : "2026-12-29T09:25:00+12:00",
-  "title" : {
-    "ru" : "Наши итоги -\nэто ты! 🫵🎄"
+  {
+    "action": {
+      "buttonTitle": {
+        "ru": "Узнать подробнее 👀"
+      },
+      "type": "url",
+      "url": "https://fluffyapp.ru/newyear27"
+    },
+    "background": "RE_WowBG",
+    "body": {
+      "ru": "Тебя очень не хватает на нашей доске славы!"
+    },
+    "id": "mess-4a345d16",
+    "isActive": true,
+    "showAt": "2026-12-29T09:25:00+12:00",
+    "title": {
+      "ru": "Наши итоги -\nэто ты! 🫵🎄"
+    }
   }
 ]
